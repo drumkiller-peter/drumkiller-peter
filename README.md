@@ -20,8 +20,8 @@ I'm a Flutter and Python developer with **5+ years of shipping production apps**
 ## 🛠️ Tech stack
 
 <p><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter%2Cdart%2Cpython%2Cfastapi%2Cmongodb%2Cpostgres%2Cfirebase%2Csqlite%2Cjs%2Cnextjs%2Cswift%2Cgithubactions%2Cgit%2Cfigma&theme=dark">
-  <img alt="Flutter, Dart, Python, FastAPI, MongoDB, PostgreSQL, Firebase, SQLite, JavaScript, Next.js, Swift, GitHub Actions, Git, Figma" src="https://skillicons.dev/icons?i=flutter%2Cdart%2Cpython%2Cfastapi%2Cmongodb%2Cpostgres%2Cfirebase%2Csqlite%2Cjs%2Cnextjs%2Cswift%2Cgithubactions%2Cgit%2Cfigma&theme=light">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter%2Cdart%2Cpython%2Cfastapi%2Cmongodb%2Cpostgres%2Cfirebase%2Csqlite%2Cjs%2Cnextjs%2Cgithubactions%2Cgit%2Cfigma&theme=dark">
+  <img alt="Flutter, Dart, Python, FastAPI, MongoDB, PostgreSQL, Firebase, SQLite, JavaScript, Next.js, GitHub Actions, Git, Figma" src="https://skillicons.dev/icons?i=flutter%2Cdart%2Cpython%2Cfastapi%2Cmongodb%2Cpostgres%2Cfirebase%2Csqlite%2Cjs%2Cnextjs%2Cgithubactions%2Cgit%2Cfigma&theme=light">
 </picture></p>
 
 **Architecture:** Clean Architecture · BLoC · Riverpod · Provider · GetX · GetIt · multi-tenant and white-label design<br>
@@ -79,26 +79,6 @@ A white-label platform for churches: one Flutter codebase that each church ships
 
 ---
 
-### <img src="assets/logos/enhancer.webp" width="30" align="top" alt=""> Video & Photo Enhancer
-
-`macOS` `Open source`
-
-A free Mac app that cleans up, compresses and converts videos and photos, and cuts the background out of photos and logos. It works entirely offline, so nothing is uploaded.
-
-- Before and after preview with trim, crop, speed and a logo watermark, plus one-click presets for WhatsApp, Reels, YouTube and email
-- Compresses to a target size, such as under 20 MB, and exports several files in a queue
-- Background removal and portrait blur on the device with Apple's Vision framework
-- A Python engine driving ffmpeg, a web interface, and a native Swift app around them
-
-<p>
-  <img src="assets/work/enhancer-videos.webp" width="390" alt="Videos tab comparing a video before and after enhancement, with a trim bar and presets">
-  <img src="assets/work/enhancer-photos.webp" width="390" alt="Photos tab removing the white background from a church logo">
-</p>
-
-**Stack:** Python · ffmpeg · Swift · JavaScript  ·  [**Source on GitHub →**](https://github.com/drumkiller-peter/video_photo_enhancer)
-
----
-
 ### Also shipped
 
 | App | What it is |
@@ -113,7 +93,6 @@ A free Mac app that cleans up, compresses and converts videos and photos, and cu
 
 | Repository | What it is |
 | --- | --- |
-| [video_photo_enhancer](https://github.com/drumkiller-peter/video_photo_enhancer) | The offline Mac app above: Python, ffmpeg and Swift |
 | [peterbkweb](https://github.com/drumkiller-peter/peterbkweb) | Source of my portfolio, [peterbk.com.np](https://www.peterbk.com.np): Astro, deployed to GitHub Pages |
 | [high_in_flutter](https://github.com/drumkiller-peter/high_in_flutter) | Flutter examples: dark mode, preserved scroll state, a Spotify-style player, marquee and singletons |
 | [ms_store_ui_clone](https://github.com/drumkiller-peter/ms_store_ui_clone) | The Microsoft Store UI rebuilt in Flutter for Windows, with a custom title bar and responsive layout |
