@@ -93,6 +93,7 @@ A white-label platform for churches: one Flutter codebase that each church ships
 
 | Repository | What it is |
 | --- | --- |
+| [video_photo_enhancer](https://github.com/drumkiller-peter/video_photo_enhancer) | An offline Mac app that compresses, converts and cleans up videos and photos |
 | [peterbkweb](https://github.com/drumkiller-peter/peterbkweb) | Source of my portfolio, [peterbk.com.np](https://www.peterbk.com.np): Astro, deployed to GitHub Pages |
 | [high_in_flutter](https://github.com/drumkiller-peter/high_in_flutter) | Flutter examples: dark mode, preserved scroll state, a Spotify-style player, marquee and singletons |
 | [ms_store_ui_clone](https://github.com/drumkiller-peter/ms_store_ui_clone) | The Microsoft Store UI rebuilt in Flutter for Windows, with a custom title bar and responsive layout |
